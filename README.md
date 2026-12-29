@@ -22,6 +22,6 @@ LLM agents with tool calling · RAG and hybrid retrieval · Flutter · React / N
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/mohammad-fadel-0492802b6/) · [Portfolio](https://goforcen.com/work) · mohammadfahil366@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mohammad-fadel-2002m/) · [Portfolio](https://goforcen.com/work) · mohammadfahil366@gmail.com
 
 Based in Palestine (GMT+2). Open to remote roles, contracts and technical partnerships.
